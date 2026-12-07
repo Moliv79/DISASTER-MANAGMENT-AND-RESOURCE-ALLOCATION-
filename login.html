@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - Climate Shield</title>
+</head>
+<body>
+
+    <h2>Climate Shield</h2>
+    <p>Disaster Response System</p>
+
+    <hr>
+
+    <h3>Login</h3>
+
+    <form id="loginForm">
+        <label>Email:</label><br>
+        <input type="email" id="email" required>
+        <br><br>
+
+        <label>Password:</label><br>
+        <input type="password" id="password" required>
+        <br><br>
+
+        <button type="submit">Login</button>
+        <p id="message"></p>
+    </form>
+
+    <script>
+        document.getElementById("loginForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const email = document.getElementById("email").value.trim();
+            const password = document.getElementById("password").value;
+
+            if (email && password) {
+                localStorage.setItem("climateShieldUser", email);
+                window.location.href = "index.html";
+            }
+        });
+    </script>
+
+</body>
+</html>
+
