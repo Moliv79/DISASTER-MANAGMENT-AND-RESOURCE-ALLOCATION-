@@ -35,4 +35,35 @@ The project uses a relational database to store and manage information related t
 - Resources
 - Resource Allocation
 - AI Chatbot
+🚀 How to Run the Project
+
+Clone this repository:
+
+git clone https://github.com/Moliv79/DISASTER-MANAGMENT-AND-RESOURCE-ALLOCATION-/tree/main
+
+Open the project folder in VS Code.
+
+Install the required dependencies, if applicable.
+
+Configure the database connection.
+
+Import the SQL database file into MySQL.
+
+Start the backend and frontend servers.
+
+Open the application in your browser.
+
+🎓 Project Type
+
+Academic Project – B.Tech Computer Science and Engineering
+
+Domain: Database Management System (DBMS)
+
+👩‍💻 Developed By
+
+Moli Verma
+
+B.Tech – Computer Science and Engineering
+
+This project demonstrates the use of database management concepts in organizing disaster-related information and supporting resource allocation during emergencies.
 
